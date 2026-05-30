@@ -13,25 +13,26 @@
   },
   "dependencies": {
     "expo": "~54.0.34",
+    "expo-desktop-modules-core": "^54.0.0",
+    "expo-desktop-prebuild-config": "^1.0.0",
+    "expo-desktop-stubs": "^54.0.0",
     "expo-status-bar": "~3.0.9",
     "react": "19.1.0",
     "react-native": "0.81.5",
-    "expo-desktop-prebuild-config": "^1.0.0",
-    "expo-desktop-modules-core": "^54.0.0",
-    "expo-desktop-stubs": "^54.0.0",
     "react-native-macos": "0.81.7",
     "react-native-windows": "0.81.25"
   },
   "devDependencies": {
-    "@types/react": "~19.1.0",
-    "typescript": "~5.9.2",
     "@react-native-community/cli": "latest",
+    "@react-native/metro-config": "~0.81",
     "@rnx-kit/metro-config": "latest",
-    "@react-native/metro-config": "~0.81"
+    "@types/react": "~19.1.0",
+    "typescript": "~5.9.2"
   },
   "private": true,
   "overrides": {
     "react": "19.1.0",
     "react-native": "0.81.5"
-  }
+  },
+  "packageManager": "yarn@4.15.0"
 }
