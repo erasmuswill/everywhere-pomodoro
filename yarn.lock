@@ -4426,7 +4426,7 @@ __metadata:
     expo-desktop-prebuild-config: "npm:^1.0.0"
     expo-desktop-stubs: "npm:^54.0.0"
     expo-status-bar: "npm:~3.0.9"
-    react: "npm:19.1.0"
+    react: "npm:19.1.4"
     react-native: "npm:0.81.5"
     react-native-macos: "npm:0.81.7"
     react-native-windows: "npm:0.81.25"
@@ -7651,10 +7651,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react@npm:19.1.0":
-  version: 19.1.0
-  resolution: "react@npm:19.1.0"
-  checksum: 10c0/530fb9a62237d54137a13d2cfb67a7db6a2156faed43eecc423f4713d9b20c6f2728b026b45e28fcd72e8eadb9e9ed4b089e99f5e295d2f0ad3134251bdd3698
+"react@npm:19.1.4":
+  version: 19.1.4
+  resolution: "react@npm:19.1.4"
+  checksum: 10c0/159257dbaf168facecc0a34825114e2b00624d315b7dca8468afcc790eadf5a49f90c0234be7492c7207239292e789e443ca419a83121898b82b0824454900f2
   languageName: node
   linkType: hard
 
